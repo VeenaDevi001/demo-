@@ -1,0 +1,10 @@
+# Sitemap location for search engines
+Sitemap: https://realdrophunter.xyz/sitemap.xml
+
+# Allow all spiders to index all directories
+User-agent: *
+Allow: /
+
+# Exclude potential sensitive queries or administration assets
+Disallow: /api/
+Disallow: /admin/

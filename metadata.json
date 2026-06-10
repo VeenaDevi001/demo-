@@ -1,0 +1,8 @@
+{
+  "name": "Real Drop Hunter",
+  "description": "Premium Crypto Airdrop Discovery & Educational Platform. Hunt Perp DEX, Testnets, Free, Retroactive, Gaming, and DeFi Airdrops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
